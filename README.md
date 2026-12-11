@@ -1,5 +1,7 @@
 # Fieldquest
 
+[Play Fieldquest on GitHub Pages](https://ramisalami-coder.github.io/Walk-game/)
+
 An Expo / React Native outdoor puzzle game for private groups. A host chooses a park and a boundary, generates a seeded Treasure Hunt from mapped landmarks, reviews the board and opens a lobby. The local prototype runs on one device without credentials.
 
 ## Start
@@ -56,3 +58,7 @@ npx expo export --platform web
 ```
 
 Before a public release, field-test GPS and landmark approaches on both mobile platforms, test hosted anonymous authentication and reconnect on two devices, and provision geographic services for expected traffic.
+
+## GitHub Pages
+
+The web build uses the project path `/Walk-game`. Pages serves the exported index, route fallback, JavaScript and assets from the root of the main branch. To update the site, export the web build, copy its index and asset directories to the publishing root, copy `index.html` to `404.html`, and retain `.nojekyll`.

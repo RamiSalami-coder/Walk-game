@@ -1,1 +1,23 @@
-{"expo":{"name":"Fieldquest","slug":"fieldquest","scheme":"fieldquest","plugins":["expo-router",["expo-location",{"locationWhenInUsePermission":"Check whether you are near a quest stop while you play."}]],"web":{"bundler":"metro"},"userInterfaceStyle":"dark"}}
+{
+  "expo": {
+    "name": "Fieldquest",
+    "slug": "fieldquest",
+    "scheme": "fieldquest",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Check whether you are near a quest stop while you play."
+        }
+      ]
+    ],
+    "web": {
+      "bundler": "metro"
+    },
+    "userInterfaceStyle": "dark",
+    "experiments": {
+      "baseUrl": "/Walk-game"
+    }
+  }
+}

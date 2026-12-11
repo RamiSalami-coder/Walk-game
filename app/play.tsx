@@ -94,7 +94,7 @@ export default function Play() {
     distance({ lat: fix.coords.latitude, lon: fix.coords.longitude }, q) <= 45;
   const invite =
     Platform.OS === "web" && typeof window !== "undefined"
-      ? window.location.origin + "/?invite=" + code
+      ? window.location.origin + (process.env.EXPO_BASE_URL || "") + "/?invite=" + code
       : Linking.createURL("/", { queryParams: { invite: code } });
   const left = Math.max(
       0,
